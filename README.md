@@ -2,7 +2,7 @@
 # Práctica 2 — Autoencoders
 
 **Asignatura:** Aprendizaje Automático II  
-**Entorno:** Google Colab  
+**Entorno:** Google Colab y Visual Studio 
 **Lenguaje:** Python  
 **Framework:** PyTorch
 
